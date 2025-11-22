@@ -20,6 +20,7 @@ public class DataProviderDemo {
 	@BeforeClass
 	void setup()
 	{
+		//
 		driver=new ChromeDriver();
 		driver.manage().timeouts().implicitlyWait(Duration.ofSeconds(10));
 	}
