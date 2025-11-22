@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="8" passed="8" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-03T18:37:59 IST" name="Suite" finished-at="2025-11-03T18:37:59 IST" duration-ms="172">
+    <groups>
+      <group name="functional">
+        <method signature="PaymentTests.paymentinDollers()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinDollers" class="Day44.PaymentTests"/>
+        <method signature="PaymentTests.paymentinRupees1()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinRupees1" class="Day44.PaymentTests"/>
+      </group> <!-- functional -->
+      <group name="regression">
+        <method signature="PaymentTests.paymentinDollers()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinDollers" class="Day44.PaymentTests"/>
+        <method signature="PaymentTests.paymentinRupees1()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinRupees1" class="Day44.PaymentTests"/>
+        <method signature="SignupTest.signupByemail()[pri:1, instance:Day44.SignupTest@639c2c1d]" name="signupByemail" class="Day44.SignupTest"/>
+        <method signature="SignupTest.signupByfacebook()[pri:1, instance:Day44.SignupTest@639c2c1d]" name="signupByfacebook" class="Day44.SignupTest"/>
+        <method signature="SignupTest.signuptwitter()[pri:1, instance:Day44.SignupTest@639c2c1d]" name="signuptwitter" class="Day44.SignupTest"/>
+      </group> <!-- regression -->
+      <group name="sanity">
+        <method signature="LoginTest.loginByEmail()[pri:1, instance:Day44.LoginTest@3e694b3f]" name="loginByEmail" class="Day44.LoginTest"/>
+        <method signature="PaymentTests.paymentinDollers()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinDollers" class="Day44.PaymentTests"/>
+        <method signature="PaymentTests.paymentinRupees1()[pri:1, instance:Day44.PaymentTests@5fe94a96]" name="paymentinRupees1" class="Day44.PaymentTests"/>
+        <method signature="LoginTest.loginByFacebook()[pri:2, instance:Day44.LoginTest@3e694b3f]" name="loginByFacebook" class="Day44.LoginTest"/>
+        <method signature="LoginTest.loginByTwitter()[pri:3, instance:Day44.LoginTest@3e694b3f]" name="loginByTwitter" class="Day44.LoginTest"/>
+      </group> <!-- sanity -->
+    </groups>
+    <test started-at="2025-11-03T18:37:59 IST" name="Test" finished-at="2025-11-03T18:37:59 IST" duration-ms="172">
+      <class name="Day44.LoginTest">
+        <test-method signature="loginByEmail()[pri:1, instance:Day44.LoginTest@3e694b3f]" started-at="2025-11-03T18:37:59 IST" name="loginByEmail" finished-at="2025-11-03T18:37:59 IST" duration-ms="16" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginByEmail -->
+        <test-method signature="loginByFacebook()[pri:2, instance:Day44.LoginTest@3e694b3f]" started-at="2025-11-03T18:37:59 IST" name="loginByFacebook" finished-at="2025-11-03T18:37:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginByFacebook -->
+        <test-method signature="loginByTwitter()[pri:3, instance:Day44.LoginTest@3e694b3f]" started-at="2025-11-03T18:37:59 IST" name="loginByTwitter" finished-at="2025-11-03T18:37:59 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- loginByTwitter -->
+      </class> <!-- Day44.LoginTest -->
+      <class name="Day44.PaymentTests">
+        <test-method signature="paymentinDollers()[pri:1, instance:Day44.PaymentTests@5fe94a96]" started-at="2025-11-03T18:37:59 IST" name="paymentinDollers" finished-at="2025-11-03T18:37:59 IST" duration-ms="2" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentinDollers -->
+        <test-method signature="paymentinRupees1()[pri:1, instance:Day44.PaymentTests@5fe94a96]" started-at="2025-11-03T18:37:59 IST" name="paymentinRupees1" finished-at="2025-11-03T18:37:59 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- paymentinRupees1 -->
+      </class> <!-- Day44.PaymentTests -->
+      <class name="Day44.SignupTest">
+        <test-method signature="signupByemail()[pri:1, instance:Day44.SignupTest@639c2c1d]" started-at="2025-11-03T18:37:59 IST" name="signupByemail" finished-at="2025-11-03T18:37:59 IST" duration-ms="3" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupByemail -->
+        <test-method signature="signupByfacebook()[pri:1, instance:Day44.SignupTest@639c2c1d]" started-at="2025-11-03T18:37:59 IST" name="signupByfacebook" finished-at="2025-11-03T18:37:59 IST" duration-ms="4" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signupByfacebook -->
+        <test-method signature="signuptwitter()[pri:1, instance:Day44.SignupTest@639c2c1d]" started-at="2025-11-03T18:37:59 IST" name="signuptwitter" finished-at="2025-11-03T18:37:59 IST" duration-ms="9" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- signuptwitter -->
+      </class> <!-- Day44.SignupTest -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>
